@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#nav-bar{
+    height: 50px;
+    width: 100%;
+    border:1px solid black;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+#logo{
+   font-size: 20px;
+   margin-right: 750px;
+   margin-left: 20px;
+}
+.navicon{
+   margin-right: 20px;
+}
+#theme{
+    margin-left: 30px;
+}
+#btn:hover{
+    color: grey;
+    font-size: 16px;
+}
+a{
+    color: black;
+   text-decoration: none;
+   font-size: 16px;
+   margin-right: 20px;
+}
+
+.hero {
+    min-height: 70vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 10%;
+    gap: 30px;
+}
+.hero-content {
+    max-width: 550px;
+}
+.hero-content h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+.her-content h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+.hero-content p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #666;
+}
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+.hero-buttons a {
+    padding: 12px 22px;
+    text-decoration: none;
+    border: 1px solid black;
+    color: black;
+}
+.hero-image img {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
