@@ -2,6 +2,12 @@
     margin: 0;
     padding: 0;
 }
+h1, h2, h3 {
+    font-weight: 700;
+}
+p {
+    font-weight: 400;
+}
 #nav-bar{
     height: 50px;
     width: 100%;
@@ -20,9 +26,10 @@
 }
 #theme{
     margin-left: 30px;
+    font-size: 20px;
 }
 #btn:hover{
-    color: grey;
+    color: #64748B;
     font-size: 16px;
 }
 a{
@@ -60,6 +67,7 @@ a{
     display: flex;
     gap: 15px;
     margin-top: 25px;
+    flex-wrap: wrap;
 }
 .hero-buttons a {
     padding: 12px 22px;
@@ -72,4 +80,53 @@ a{
     height: 350px;
     object-fit: cover;
     border-radius: 10px;
+}
+.social{
+    display: flex;
+    flex-basis: 100%;
+    gap: 30px;
+    font-size: 25px;
+}
+#social:hover{
+    color: red;
+}
+
+.typing {
+    width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid black;
+
+    animation: typing 5s steps(16) infinite,
+               cursor 0.7s infinite;
+}
+@keyframes typing {
+    0% {
+        width: 0;
+    }
+    40% {
+        width: 16ch;
+    }
+    75% {
+        width: 16ch;
+    }
+    100% {
+        width: 0;
+    }
+}
+@keyframes cursor {
+    50% {
+        border-color: transparent;
+    }
+}
+
+.hero-content h2, .hero-content p, .hero-buttons {
+    opacity: 0;
+    animation: appear 1s ease forwards;
+    animation-delay: 1s;
+}
+@keyframes appear {
+    to {
+        opacity: 1;
+    }
 }
