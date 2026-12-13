@@ -11,22 +11,22 @@
     <div id="nav-bar">
         <h4 id="logo">Narayan</h4>
         <nav class="navicon">
-            <a id="btn" href="#">Home</a>
-            <a id="btn" href="#">About</a>
-            <a id="btn" href="#">Skills</a>
-            <a id="btn" href="#">Projects</a>
-            <a id="btn" href="#">Contact</a>
+            <a id="btn" href="#home">Home</a>
+            <a id="btn" href="#about">About</a>
+            <a id="btn" href="#skill">Skills</a>
+            <a id="btn" href="#proj">Projects</a>
+            <a id="btn" href="#contact">Contact</a>
             <button id="theme"><i class="fa-solid fa-circle-half-stroke"></i></button>
         </nav>
     </div>
-    <section class="hero">
+    <section id="home" class="hero">
         <div class="hero-content">
             <h1 class="typing">Hi, I'm Narayan.</h1>
             <h2>Beginner Web Developer</h2>
             <p>I am a computer science student passionate about building websites and learning new technologies.</p>
             <div class="hero-buttons">
-                <a href="#projects" id="project">View Projects</a>
-                <a href="#contact" id="cont">Contact Me</a>
+                <a href="#projects" id="project" class="hovv">View Projects <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="#contact" class="hovv" id="cont">Contact Me</a>
                 <div class="social">
                     <i id="social" class="fa-brands fa-github"></i>
                     <i id="social" class="fa-brands fa-linkedin"></i>
@@ -34,18 +34,20 @@
             </div>
         </div>
         <div class="hero-image">
-            <img src="pic.jpg" alt="My Profile">
+            <img src="images/pic.jpg" alt="My Profile">
         </div>
     </section>
 
     <div id="line"></div>
     <div id="content">
+        <img id="picture" src="images/pictur.png">
         <div id="about">
             <h2 id="title">About Me</h2>
             <p>Hello! I'm Narayan, a passionate web developer with a strong foundation in computer science. 
                 I enjoy creating dynamic and user-friendly websites.</p>
         </div>
-        <div id="v-line"></div>
+    </div>
+    <div id="line"></div>
         <div id="skill">
             <h2 id="title">Skills</h2>
             <div id="skills">
@@ -79,10 +81,52 @@
                 </div>
             </div>
         </div>
+        <div id="line"></div>
+
+    <div id="proj">
+        <h2 id="sub">Projects</h2>
+        <div id="box">
+            <img id="bank" src="images/bank.png">
+            <h5>Bank Management System</h5>
+            <p id="conte">A simple Bank Management System using C++ in CLI.</p>
+            <div id="extra">
+                <p class="out">C++</p>
+                <a id="link" href="https://github.com/nirdesh-stha/Bank-Management-System-CLI"> Github <i class="fa-solid fa-arrow-up-right-from-square"></i> </a>
+            </div>
+        </div>
+            
+        <div id="box">
+            <img id="bank" src="images/cloth.jpg">
+            <h5>Clothing Store</h5>
+            <p id="conte">A simple Frontend Clothing store using HTML, CSS and JavaScript.</p>
+            <div id="extra">
+                <p class="out">HTML</p>
+                <p class="out">CSS</p>
+                <a id="link" href="https://github.com/nirdesh-stha/FRONTEND-CLOTHING/blob/main/index.html"> Github <i class="fa-solid fa-arrow-up-right-from-square"></i> </a>
+            </div>
+        </div>
+
+        <div id="box">
+            <img id="bank" src="images/cal.png">
+            <h5>Calculator</h5>
+            <p id="conte">A calculator made using JavaScript.</p>
+            <div id="extra">
+                <p class="out">JavaScript</p>
+                <a id="link" href="https://github.com/nirdesh-stha/JS-Calculator"> Github <i class="fa-solid fa-arrow-up-right-from-square"></i> </a>
+            </div>
+        </div>
+
+        <div id="box">
+            <img id="bank" src="images/bank.png">
+            <h5>Bank Management System</h5>
+            <p id="conte">A simple Bank Management System using C++ in CLI.</p>
+            <div id="extra">
+                <p class="out">C++</p>
+                <a id="link" href="https://github.com/nirdesh-stha/Bank-Management-System-CLI"> Github <i class="fa-solid fa-arrow-up-right-from-square"></i> </a>
+            </div>
+        </div>
     </div>
     <div id="line"></div>
-
-    <div>sad</div>
 
     <script src="portfolio.js"></script>
 </body>

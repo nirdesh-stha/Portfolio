@@ -9,16 +9,20 @@ p {
     font-weight: 400;
 }
 #nav-bar{
+    position: fixed;
+    top: 0;
+    left: 0;
     height: 50px;
     width: 100%;
     border:1px solid black;
     display: flex;
     justify-content: flex-start;
     align-items: center;
+    box-sizing: border-box;
 }
 #logo{
    font-size: 20px;
-   margin-right: 750px;
+   margin-right: 630px;
    margin-left: 20px;
 }
 .navicon{
@@ -29,9 +33,33 @@ p {
     font-size: 20px;
     border: 0px solid black;
 }
-#btn:hover{
-    color: #64748B;
-    font-size: 16px;
+#btn::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: black;
+    bottom: 0;
+    left: 0;
+    transition: width 0.3s ease;
+}
+#btn:hover::after {
+    width: 100%;
+}
+#btn:hover {
+    transform: translateY(-3px);
+    color: #555;
+}
+#btn {
+    display: inline-block;
+}
+#btn {
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+#btn:hover {
+    background: #eeeeee;
 }
 a{
     color: black;
@@ -41,7 +69,7 @@ a{
 }
 
 .hero {
-    min-height: 70vh;
+    min-height: 90vh;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -73,9 +101,13 @@ a{
 .hero-buttons a {
     padding: 12px 22px;
     text-decoration: none;
-    border: 1px solid black;
+    border: 1px solid #808080;
     color: black;
     border-radius: 15px;
+}
+.hovv:hover{
+    background-color: grey;
+    font-size: 101%;
 }
 .hero-image img {
     width: 250px;
@@ -162,22 +194,32 @@ a{
 
 #content{
     display: flex;
-    justify-content: space-between;
+    /* justify-content: center; */
     align-items: center;
     padding: 20px;
-    gap: 30px;
+    gap: 80px;
+    margin-left: 60px;
 }
 
 #about{
         max-width: 450px;
         margin-left: 30px;
 }
+#picture{
+    width: 200px;
+    height: 450px;
+    
+}
 
+#skill{
+    margin-left: 50px;
+}
 #skills {
     flex: 1;
     display: flex;
     justify-content: space-between;
-    gap: 20px;
+    gap: 15px;
+    margin-left: 30px;
 }
 
 .skill-group {
@@ -197,7 +239,7 @@ a{
 }
 
 .pro {
-    border: 1px solid black;
+    border: 1px solid none;
     padding: 5px 10px;
     border-radius: 10px;
     background-color: #808080;
@@ -205,6 +247,62 @@ a{
     font-size: 14px;
 }
 
+#proj{
+    display: flex;
+    gap: 20px;
+    margin-left:50px;
+    margin-top: 20px;
+    margin-bottom:20px;
+}
+
+#box {
+    min-height: 210px;
+    width: 250px;
+    border: 1px solid #808080;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#bank {
+    height: 100px;
+    width: 220px;
+    border: 1px solid #808080;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+#box h5 {
+    margin: 8px 0;
+}
+
+#conte {
+    margin: 0;
+    font-size: smaller;
+    font-weight: lighter;
+    width: 100%;
+}
+
+#extra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: auto;
+}
+
+#extra p {
+    margin: 0;
+}
+.out{
+    border:1px solid #808080;
+    border-radius: 5px;
+    background-color: #808080;
+}
 
 
 
