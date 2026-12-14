@@ -9,7 +9,7 @@ p {
     font-weight: 400;
 }
 #nav-bar{
-    position: fixed;
+    position:sticky;
     top: 0;
     left: 0;
     height: 50px;
@@ -202,17 +202,54 @@ a{
 }
 
 #about{
-        max-width: 450px;
+        max-width: 600px;
         margin-left: 30px;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
-#picture{
-    width: 200px;
-    height: 450px;
-    
+/* Image animation */
+.image-wrapper {
+    width: 250px;
+    height: 350px;
+    overflow: hidden;
+}
+.vertical-line {
+    width: 3px;
+    min-width: 3px;
+    height: 350px;
+    background-color: grey;
+    flex-shrink: 0;
+}
+.about-container {
+    display: flex;
+    align-items: center;
+    height: 350px;
+}
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    transform: translateX(100%);
+    transition: transform 1s ease;
+}
+.image-wrapper.show img {
+    transform: translateX(0);
+}
+/* About text animation */
+.about-text {
+    opacity: 0;
+    transform: translateX(-100px);
+    transition: all 1s ease;
+}
+.about-text.show {
+    opacity: 1;
+    transform: translateX(0);
 }
 
 #skill{
+    margin-top: 20px;
     margin-left: 50px;
+    margin-bottom: 20px;
 }
 #skills {
     flex: 1;
@@ -302,6 +339,169 @@ a{
     border:1px solid #808080;
     border-radius: 5px;
     background-color: #808080;
+}
+
+
+
+
+#contact {
+    padding: 40px 10%;
+}
+.contact-heading {
+    max-width: 650px;
+    margin-bottom: 55px;
+}
+.contact-heading h2 {
+    font-size: 42px;
+    margin: 15px 0;
+    line-height: 1.2;
+}
+.contact-heading > p:last-child {
+    line-height: 1.7;
+}
+.contact-container {
+    display: flex;
+    gap: 40px;
+    align-items: stretch;
+}
+.contact-info {
+    flex: 1;
+    padding: 40px;
+    border: 1px solid grey;
+    border-radius: 15px;
+    background: rgba(128, 128, 128, 0.06);
+}
+.contact-info h3 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+.contact-info > p {
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.contact-icon {
+    width: 45px;
+    height: 45px;
+    border: 1px solid #808080;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+.contact-item p {
+    margin-top: 5px;
+}
+.social-connect {
+    border-top: 1px solid #808080;
+    margin-top: 35px;
+    padding-top: 25px;
+}
+.social-connect p {
+    margin-bottom: 15px;
+}
+.social-connect a {
+    display: inline-block;
+    color: inherit;
+    text-decoration: none;
+    margin-right: 20px;
+    transition: 0.3s;
+}
+
+.social-connect a:hover {
+    transform: translateY(-3px);
+    text-decoration: underline;
+}
+.contact-form {
+    flex: 1.2;
+    padding: 40px;
+    border: 1px solid #808080;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(128, 128, 128, 0.12);
+}
+.form-heading {
+    margin-bottom: 30px;
+}
+.form-heading h3 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+.input-group label {
+    font-size: 14px;
+    font-weight: 600;
+}
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #808080;
+    border-radius: 8px;
+    background: transparent;
+    color: inherit;
+    font-family: inherit;
+    outline: none;
+    transition: 0.3s;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: currentColor;
+    box-shadow: 0 0 0 3px rgba(128, 128, 128, 0.12);
+}
+.contact-form textarea {
+    resize: vertical;
+}
+.contact-form button {
+    padding: 15px;
+    border: 1px solid currentColor;
+    border-radius: 8px;
+    background: black;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.contact-form button span {
+    margin-left: 8px;
+}
+.contact-form button:hover {
+    background: transparent;
+    color: inherit;
+    transform: translateY(-3px);
+}
+@media (max-width: 768px) {
+    #contact {
+        padding: 70px 6%;
+    }
+
+    .contact-heading h2 {
+        font-size: 32px;
+    }
+
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 25px;
+    }
 }
 
 
