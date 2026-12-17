@@ -80,7 +80,7 @@ a{
     font-size: 50px;
     margin-bottom: 15px;
 }
-.her-content h2 {
+.hero-content h2 {
     font-size: 28px;
     margin-bottom: 20px;
 }
@@ -116,7 +116,9 @@ a{
     display: flex;
     flex-basis: 100%;
     gap: 30px;
-    font-size: 25px;
+}
+#social{
+    font-size: 30px;
 }
 #social:hover{
     color: red;
@@ -531,6 +533,8 @@ a{
 }
 
 
+
+
 #footer {
     margin-top: 80px;
     padding: 50px 8% 20px;
@@ -675,4 +679,116 @@ body.dark .footer-bottom {
 }
 body.dark .footer-bottom a {
     color: white;
+}
+
+@media (max-width: 768px) {
+
+    #nav-bar {
+        height: auto;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 8px 12px;
+        background: white;              /* so content doesn't show through the sticky bar */
+    }
+    body.dark #nav-bar { background: #1A1A1A; }
+    #logo {
+        margin: 0;
+    }
+    .navicon {
+        margin: 0;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 2px;
+    }
+    a {
+        margin-right: 0;
+        font-size: 14px;
+    }
+    #btn {
+        padding: 6px 8px;
+    }
+    #theme {
+        margin-left: 6px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;   /* photo on top, text below */
+        text-align: center;
+        padding: 30px 6%;
+        min-height: auto;
+    }
+    .hero-content {
+        max-width: 100%;
+    }
+    .hero-content h1 {
+        font-size: 32px;
+    }
+    .hero-content h2 {
+        font-size: 22px;
+    }
+    .hero-buttons {
+        justify-content: center;
+    }
+    .social {
+        justify-content: center;
+    }
+    .hero-image img {
+        width: 200px;
+        height: 240px;
+    }
+    .typing {
+        margin: 0 auto 15px;   /* keeps the typing text centered */
+    }
+
+    #content {
+        flex-direction: column;
+        margin-left: 0;
+        padding: 20px 6%;
+        gap: 25px;
+    }
+    .about-container {
+        height: auto;
+        flex-direction: column;
+    }
+    .vertical-line {
+        display: none;
+    }
+    .image-wrapper {
+        width: 220px;
+        height: 300px;
+    }
+    #about {
+        max-width: 100%;
+        margin-left: 0;
+    }
+
+    #skill {
+        margin: 20px 6%;
+    }
+    #skills {
+        flex-direction: column;
+        margin-left: 0;
+        gap: 20px;
+    }
+
+    #proj {
+        flex-direction: column;
+        align-items: center;
+        margin: 20px 6%;
+    }
+    #proj h2 {
+        align-self: flex-start;
+    }
+    #box {
+        width: 100%;
+        max-width: 320px;
+    }
+    #bank {
+        width: 100%;
+    }
+}
+@media (max-width: 400px) {
+    .hero-content h1 { font-size: 26px; }
+    .contact-heading h2 { font-size: 26px; }
 }
